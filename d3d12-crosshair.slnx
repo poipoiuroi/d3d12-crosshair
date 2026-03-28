@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="d3d12-crosshair.vcxproj" Id="34a93912-fd7c-4af2-bc34-ef354dc3ef2e" />
+</Solution>
